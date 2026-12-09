@@ -21,11 +21,12 @@ Ask questions about a PDF, EPUB, or text book. It indexes the text with pgvector
 ⚡ **[AI Zipper](https://github.com/wiz-abhi/Zipper)** · [Try it](https://zipper-five.vercel.app/)  
 Turn a pile of files into an organized ZIP. It groups filenames using rules and clustering, with optional MiniLM embeddings that run in the browser.
 
-## Other things I’ve built
+## Hackathon builds
 
-- **[Project-P](https://github.com/wiz-abhi/Project-P)** — A C++20 chess engine I’m building from scratch, starting with bitboards and legal move generation.
-- **[JustShare](https://github.com/wiz-abhi/JustShare)** — Share files and text through links with end-to-end encryption using the Web Crypto API.
-- **[Shree Anant Traders catalog](https://github.com/wiz-abhi/electric-catalog)** — An electrical product catalog with an admin panel and a separate Express and MongoDB backend.
+- **[SOBER](https://github.com/wiz-abhi/SOBER)** — A CI workflow for AI agent memory. It versions a Cognee knowledge graph, runs regression checks, and can roll back changes.
+- **[Kavach](https://github.com/wiz-abhi/Kavach)** — A Neo4j dashboard that detects coordinated fraud rings by connecting accounts, devices, and transactions. [Watch the demo](https://youtu.be/EZZLWpmqrS0)
+- **[Quiet Hours](https://github.com/wiz-abhi/Quiet-Hours)** — A Slack app that spots prolonged solo incident response, drafts a handoff, and asks before paging a backup.
+- **[Whodunit](https://github.com/wiz-abhi/WhodUnit)** — Compares healthy and failing traces, then turns the distinguishing pattern into a verified SigNoz query. [Try the replay](https://wiz-abhi-whodunit-replay.static.hf.space/)
 
 <details>
 <summary>Open source and coding practice</summary>
