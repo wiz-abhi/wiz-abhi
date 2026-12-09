@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 205" width="900" height="205">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101727"/><stop offset="1" stop-color="#141e34"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#7892b9" opacity=".18"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="898" height="203" rx="18" fill="url(#bg)" stroke="#485675"/>
+  <rect x="1" y="1" width="898" height="203" rx="18" fill="url(#dots)"/>
+  <path d="M300 26v153M600 26v153" stroke="#7687ad" opacity=".35"/>
+  <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#71edce" d="M56 91h25l12-21 15 38 19-62 19 82 18-61 17 35 13-23 12 12h38"/>
+    <path stroke="#b2a5ff" d="M393 54h104a9 9 0 0 1 9 9v49a9 9 0 0 1-9 9h-53l-20 16v-16h-31a9 9 0 0 1-9-9V63a9 9 0 0 1 9-9Z"/>
+    <path stroke="#b2a5ff" d="M406 75h76m-76 13h59m-59 13h40"/>
+    <path stroke="#ffc386" d="M687 73V59h43l12 14h61v53H687Z"/>
+    <path stroke="#ffc386" d="M730 99h30m-15-13v26"/>
+  </g>
+  <g text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="23" font-weight="bold">
+    <text x="150" y="167" fill="#71edce">VOICE</text>
+    <text x="450" y="167" fill="#c4baff">RETRIEVAL</text>
+    <text x="750" y="167" fill="#ffc386">ON-DEVICE</text>
+  </g>
+</svg>

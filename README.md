@@ -1,91 +1,29 @@
-<div align="center">
+# Abhishek Gupta
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:10131F,45:17233B,100:174A52&height=190&section=header&text=ABHISHEK%20GUPTA&fontSize=42&fontColor=F1F5F9&fontAlignY=42&desc=AI%20DEVELOPER%20%20%E2%80%A2%20%20BUILDING%20USEFUL%20THINGS%20WITH%20AI&descSize=14&descColor=72E0C1&descAlignY=70" width="100%" alt="Abhishek Gupta — AI Developer" />
+**AI developer · Computer Science student**
 
-### I turn AI ideas into products people can actually use.
+I build AI apps around three things I care about: conversations that feel natural, answers you can trace to a source, and tools that can work with private data on your own device.
 
-LLM-powered apps · retrieval systems · full-stack development
+[abhix.dev](https://abhix.dev/) · [LinkedIn](https://www.linkedin.com/in/abhishek-gupta-4b03b9276/) · [Email](mailto:abhishekg8318@gmail.com)
 
-[![Portfolio](https://img.shields.io/badge/abhix.dev-10131F?style=for-the-badge&logo=vercel&logoColor=72E0C1)](https://abhix.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-10131F?style=for-the-badge&logo=linkedin&logoColor=72E0C1)](https://www.linkedin.com/in/abhishek-gupta-4b03b9276/)
-[![Email](https://img.shields.io/badge/Email-10131F?style=for-the-badge&logo=gmail&logoColor=72E0C1)](mailto:abhishekg8318@gmail.com)
+![Three AI capabilities across my projects: streaming voice, retrieval with citations, and on-device classification.](assets/ai-workbench.svg)
 
-</div>
+## Featured projects
 
----
+### [RealPrep AI](https://github.com/wiz-abhi/RealPrep-AI) · Streaming voice
 
-## ✳ A little about me
+Practice an interview out loud, interrupt the AI mid-answer, and get feedback on how you did. The interviewer builds a question plan from your résumé and uses actual code execution results during technical rounds.
 
-I'm Abhishek, a Computer Science student interested in applied AI and product development. I like building across the stack: shaping the experience, connecting the AI, and making the whole thing work.
+**Under the hood:** Sarvam AI, browser voice activity detection, streaming responses, and a state machine to keep interviews on track.
 
-**Curious about:** LLM applications · RAG & semantic search · AI-assisted learning · developer tools
+### [BookQWise AI](https://github.com/wiz-abhi/BookWise-AI) · Answers with citations
 
-## ⟡ Selected projects
+Upload a book and ask about a passage, character, or idea. Answers cite the book so you can check them against the original text.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Under the hood:** PDF, EPUB, and text ingestion, OCR for scanned pages, pgvector search, and Gemini for answer generation.
 
-### 01 · 🎙️ [RealPrep AI](https://github.com/wiz-abhi/RealPrep-AI)
+### [AI Zipper](https://github.com/wiz-abhi/Zipper) · On-device classification
 
-**Practice interviews with an AI coach.**
+Drop in a pile of files, review the suggested folders, then download an organized ZIP. Classification uses filenames and runs entirely in the browser.
 
-Voice and text interview sessions, resume-grounded questions, coding practice, and personalized feedback.
-
-React · Express · pgvector · Hume AI
-
-</td>
-<td width="50%" valign="top">
-
-### 02 · 📚 [BookQWise AI](https://github.com/wiz-abhi/BookWise-AI)
-
-**Have a conversation with what you read.**
-
-Ask questions about uploaded books and explore their contents with semantic search and citation-backed answers.
-
-Next.js · Neon · pgvector · Gemini
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 03 · ⚡ [AI Zipper](https://github.com/wiz-abhi/Zipper)
-
-**A calmer way to organize files.**
-
-A privacy-first organizer that classifies files in your browser. Your files stay on your device.
-
-Next.js · Zustand · transformers.js
-
-</td>
-<td width="50%" valign="top">
-
-### ⌘ The toolbox
-
-**Code**  
-TypeScript · JavaScript · Python · C++
-
-**Build**  
-React · Next.js · Node.js · Express
-
-**AI & data**  
-LLM apps · RAG · embeddings · pgvector
-
-</td>
-</tr>
-</table>
-
-## ⌁ What I'm exploring
-
-How to make AI features feel useful, grounded, and easy to trust — from better retrieval to thoughtful product experiences.
-
----
-
-<div align="center">
-
-**Want to see more?** [abhix.dev](https://abhix.dev) · [GitHub repositories](https://github.com/wiz-abhi?tab=repositories)
-
-<sub>Curious by default. Building one useful thing at a time.</sub>
-
-</div>
+**Under the hood:** Filename rules, TF-IDF and k-means clustering, and optional MiniLM embeddings via Transformers.js.
