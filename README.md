@@ -1,72 +1,91 @@
-<!-- A focused portfolio: clear identity, real projects, direct links. -->
-
 <div align="center">
 
-# Abhishek Gupta
-### AI Developer · Computer Science student
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:10131F,45:17233B,100:174A52&height=190&section=header&text=ABHISHEK%20GUPTA&fontSize=42&fontColor=F1F5F9&fontAlignY=42&desc=AI%20DEVELOPER%20%20%E2%80%A2%20%20BUILDING%20USEFUL%20THINGS%20WITH%20AI&descSize=14&descColor=72E0C1&descAlignY=70" width="100%" alt="Abhishek Gupta — AI Developer" />
 
-I build AI-powered products that help people prepare, learn, and get organized.
+### I turn AI ideas into products people can actually use.
 
-[Portfolio](https://devv-abhishek.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abhishek-gupta-4b03b9276/) · [Email](mailto:abhishekg8318@gmail.com)
+LLM-powered apps · retrieval systems · full-stack development
+
+[![Portfolio](https://img.shields.io/badge/abhix.dev-10131F?style=for-the-badge&logo=vercel&logoColor=72E0C1)](https://abhix.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-10131F?style=for-the-badge&logo=linkedin&logoColor=72E0C1)](https://www.linkedin.com/in/abhishek-gupta-4b03b9276/)
+[![Email](https://img.shields.io/badge/Email-10131F?style=for-the-badge&logo=gmail&logoColor=72E0C1)](mailto:abhishekg8318@gmail.com)
 
 </div>
 
 ---
 
-## What I’m interested in
+## ✳ A little about me
 
-Applied AI, LLM-powered products, retrieval-augmented generation, and full-stack development. I like making ideas usable: thoughtful interfaces, useful AI features, and systems that work end to end.
+I'm Abhishek, a Computer Science student interested in applied AI and product development. I like building across the stack: shaping the experience, connecting the AI, and making the whole thing work.
 
-## Selected work
+**Curious about:** LLM applications · RAG & semantic search · AI-assisted learning · developer tools
+
+## ⟡ Selected projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🎙️ [RealPrep AI](https://github.com/wiz-abhi/RealPrep-AI)
+### 01 · 🎙️ [RealPrep AI](https://github.com/wiz-abhi/RealPrep-AI)
 
-An AI interview practice app with voice and text sessions, resume-grounded questions, coding practice, and personalized coaching reports.
+**Practice interviews with an AI coach.**
 
-**React · Express · Prisma · pgvector · Hume AI**
+Voice and text interview sessions, resume-grounded questions, coding practice, and personalized feedback.
+
+React · Express · pgvector · Hume AI
 
 </td>
 <td width="50%" valign="top">
 
-### 📚 [BookQWise AI](https://github.com/wiz-abhi/BookWise-AI)
+### 02 · 📚 [BookQWise AI](https://github.com/wiz-abhi/BookWise-AI)
 
-Ask questions about your books and get answers grounded in their content, with semantic search and citations.
+**Have a conversation with what you read.**
 
-**Next.js · Neon · pgvector · Gemini**
+Ask questions about uploaded books and explore their contents with semantic search and citation-backed answers.
+
+Next.js · Neon · pgvector · Gemini
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ [AI Zipper](https://github.com/wiz-abhi/Zipper)
+### 03 · ⚡ [AI Zipper](https://github.com/wiz-abhi/Zipper)
 
-A privacy-first file organizer that classifies and sorts files in the browser. Your files stay on your device.
+**A calmer way to organize files.**
 
-**Next.js · Zustand · transformers.js**
+A privacy-first organizer that classifies files in your browser. Your files stay on your device.
+
+Next.js · Zustand · transformers.js
 
 </td>
 <td width="50%" valign="top">
 
-### 🧰 What I use
+### ⌘ The toolbox
 
-**Languages:** TypeScript, JavaScript, Python, C++  
-**Build with:** React, Next.js, Node.js, Express  
-**AI:** LLM applications, RAG, embeddings, pgvector  
-**Tools:** Git, GitHub, Docker, Vercel
+**Code**  
+TypeScript · JavaScript · Python · C++
+
+**Build**  
+React · Next.js · Node.js · Express
+
+**AI & data**  
+LLM apps · RAG · embeddings · pgvector
 
 </td>
 </tr>
 </table>
 
+## ⌁ What I'm exploring
+
+How to make AI features feel useful, grounded, and easy to trust — from better retrieval to thoughtful product experiences.
+
 ---
 
 <div align="center">
 
-[More about me and my work →](https://devv-abhishek.vercel.app/)
+**Want to see more?** [abhix.dev](https://abhix.dev) · [GitHub repositories](https://github.com/wiz-abhi?tab=repositories)
+
+<sub>Curious by default. Building one useful thing at a time.</sub>
 
 </div>
