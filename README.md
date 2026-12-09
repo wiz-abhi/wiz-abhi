@@ -1,45 +1,72 @@
-# Abhishek Gupta · AI Developer
+<!-- A focused portfolio: clear identity, real projects, direct links. -->
 
-**I build practical AI products, from retrieval and interview coaching to privacy-first tools.**
+<div align="center">
 
-[Portfolio](https://devv-abhishek.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abhishek-gupta-4b03b9276/) · [LeetCode](https://leetcode.com/u/Abhishek8318/) · [Email](mailto:abhishekg8318@gmail.com)
+# Abhishek Gupta
+### AI Developer · Computer Science student
+
+I build AI-powered products that help people prepare, learn, and get organized.
+
+[Portfolio](https://devv-abhishek.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abhishek-gupta-4b03b9276/) · [Email](mailto:abhishekg8318@gmail.com)
+
+</div>
 
 ---
 
-## About
+## What I’m interested in
 
-I'm a Computer Science student focused on building useful AI-powered products. I enjoy taking an idea from prototype to a working application, with an emphasis on clear user experiences and systems that can be tested.
+Applied AI, LLM-powered products, retrieval-augmented generation, and full-stack development. I like making ideas usable: thoughtful interfaces, useful AI features, and systems that work end to end.
 
-**Currently exploring:** LLM applications · RAG and vector search · AI agents · full-stack product development
+## Selected work
 
-## Featured projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🎙️ [RealPrep AI](https://github.com/wiz-abhi/RealPrep-AI)
-AI-powered interview practice with voice and text sessions, resume-grounded questions, a coding editor, and personalized coaching reports.
 
-React · Express · Prisma · pgvector · Hume AI
+An AI interview practice app with voice and text sessions, resume-grounded questions, coding practice, and personalized coaching reports.
+
+**React · Express · Prisma · pgvector · Hume AI**
+
+</td>
+<td width="50%" valign="top">
 
 ### 📚 [BookQWise AI](https://github.com/wiz-abhi/BookWise-AI)
-A book companion for asking questions about uploaded books, with semantic search and citation-backed answers.
 
-Next.js · Neon · pgvector · Gemini
+Ask questions about your books and get answers grounded in their content, with semantic search and citations.
+
+**Next.js · Neon · pgvector · Gemini**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### ⚡ [AI Zipper](https://github.com/wiz-abhi/Zipper)
-A privacy-first file organizer that sorts files in the browser using a layered classification approach. Files stay on your device.
 
-Next.js · Zustand · transformers.js
+A privacy-first file organizer that classifies and sorts files in the browser. Your files stay on your device.
 
-## Tools I use
+**Next.js · Zustand · transformers.js**
+
+</td>
+<td width="50%" valign="top">
+
+### 🧰 What I use
 
 **Languages:** TypeScript, JavaScript, Python, C++  
-**Development:** React, Next.js, Node.js, Express, FastAPI  
-**AI & data:** RAG, embeddings, pgvector, Gemini, agentic AI  
+**Build with:** React, Next.js, Node.js, Express  
+**AI:** LLM applications, RAG, embeddings, pgvector  
 **Tools:** Git, GitHub, Docker, Vercel
+
+</td>
+</tr>
+</table>
 
 ---
 
 <div align="center">
 
-*Building, learning, and making AI useful.*
+[More about me and my work →](https://devv-abhishek.vercel.app/)
 
 </div>
