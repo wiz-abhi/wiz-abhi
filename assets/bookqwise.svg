@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="148" viewBox="0 0 900 148">
+  <rect x=".5" y=".5" width="899" height="147" rx="17" fill="#181b21" stroke="#414753"/>
+  <rect x="565" y="10" width="325" height="128" rx="11" fill="#c6cbff" opacity=".08"/>
+  <circle cx="42" cy="44" r="5" fill="#c6cbff"/>
+  <text x="58" y="50" fill="#c6cbff" font-family="Consolas, monospace" font-size="17" letter-spacing="2">RETRIEVAL WITH CITATIONS</text>
+  <text x="36" y="110" fill="#f8f7f3" font-family="Arial, sans-serif" font-size="54" font-weight="700">BookQWise AI</text>
+  <g transform="translate(596 14)" color="#c6cbff" fill="none" stroke="#c6cbff" stroke-linejoin="round" stroke-linecap="round"><path d="M30 22h77l20 20v58H30zM107 22v20h20M47 52h40M47 65h57M47 78h46" stroke-width="2.5"/>
+<path d="M137 61h39m-7-7 7 7-7 7" stroke-width="2.5"/>
+<rect x="185" y="36" width="56" height="50" rx="10" stroke-width="2.5"/>
+<text x="213" y="69" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="23">[1]</text></g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="148" viewBox="0 0 900 148">
+  <rect x=".5" y=".5" width="899" height="147" rx="17" fill="#181b21" stroke="#414753"/>
+  <rect x="565" y="10" width="325" height="128" rx="11" fill="#dff597" opacity=".08"/>
+  <circle cx="42" cy="44" r="5" fill="#dff597"/>
+  <text x="58" y="50" fill="#dff597" font-family="Consolas, monospace" font-size="17" letter-spacing="2">ON-DEVICE CLASSIFICATION</text>
+  <text x="36" y="110" fill="#f8f7f3" font-family="Arial, sans-serif" font-size="54" font-weight="700">AI Zipper</text>
+  <g transform="translate(596 14)" color="#dff597" fill="none" stroke="#dff597" stroke-linejoin="round" stroke-linecap="round"><rect x="25" y="28" width="42" height="64" rx="7" opacity=".45"/><rect x="35" y="20" width="42" height="64" rx="7" fill="#24292f" stroke-width="2.5"/>
+<path d="M48 42h15m-15 12h15m-15 12h10M91 60h47m-7-7 7 7-7 7" stroke-width="2.5"/>
+<path d="M156 91V35h25l10 10h51v46zM198 52h9m-9 10h9m-9 10h9m-9 10h9" stroke-width="2.5"/></g>
+</svg>

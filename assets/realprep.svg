@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="148" viewBox="0 0 900 148">
+  <rect x=".5" y=".5" width="899" height="147" rx="17" fill="#181b21" stroke="#414753"/>
+  <rect x="565" y="10" width="325" height="128" rx="11" fill="#f5b9ff" opacity=".08"/>
+  <circle cx="42" cy="44" r="5" fill="#f5b9ff"/>
+  <text x="58" y="50" fill="#f5b9ff" font-family="Consolas, monospace" font-size="17" letter-spacing="2">STREAMING VOICE</text>
+  <text x="36" y="110" fill="#f8f7f3" font-family="Arial, sans-serif" font-size="54" font-weight="700">RealPrep AI</text>
+  <g transform="translate(596 14)" color="#f5b9ff" fill="none" stroke="#f5b9ff" stroke-linejoin="round" stroke-linecap="round"><path d="M16 60H244M16 28H244M16 92H244" opacity=".24" stroke-dasharray="4 7"/>
+<path d="M18 60h17l9-10 10 20 12-35 12 56 14-73 14 83 14-68 13 43 12-32 13 24 12-17 13 9h51" stroke-width="3"/>
+<circle cx="236" cy="60" r="5" fill="currentColor" stroke="none"/></g>
+</svg>

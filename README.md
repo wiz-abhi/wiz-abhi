@@ -1,29 +1,25 @@
-# Abhishek Gupta
+<a href="https://abhix.dev/"><img src="assets/ai-workbench.svg" width="900" alt="Abhishek Gupta, AI developer. Visit abhix.dev." /></a>
 
-**AI developer · Computer Science student**
+I'm Abhishek, a Computer Science student building AI apps you can talk to, learn from, and run on your own device.
 
-I build AI apps around three things I care about: conversations that feel natural, answers you can trace to a source, and tools that can work with private data on your own device.
-
-[abhix.dev](https://abhix.dev/) · [LinkedIn](https://www.linkedin.com/in/abhishek-gupta-4b03b9276/) · [Email](mailto:abhishekg8318@gmail.com)
-
-![Three AI capabilities across my projects: streaming voice, retrieval with citations, and on-device classification.](assets/ai-workbench.svg)
+[Portfolio](https://abhix.dev/) · [LinkedIn](https://www.linkedin.com/in/abhishek-gupta-4b03b9276/) · [Email](mailto:abhishekg8318@gmail.com)
 
 ## Featured projects
 
-### [RealPrep AI](https://github.com/wiz-abhi/RealPrep-AI) · Streaming voice
+[![RealPrep AI — streaming voice](assets/realprep.svg)](https://github.com/wiz-abhi/RealPrep-AI)
 
-Practice an interview out loud, interrupt the AI mid-answer, and get feedback on how you did. The interviewer builds a question plan from your résumé and uses actual code execution results during technical rounds.
+Practice an interview out loud and interrupt the AI mid-answer. It tailors questions to your résumé and uses actual code execution results during technical rounds.
 
-**Under the hood:** Sarvam AI, browser voice activity detection, streaming responses, and a state machine to keep interviews on track.
+<sub>Sarvam AI · Voice activity detection · Streaming responses</sub> · [View source →](https://github.com/wiz-abhi/RealPrep-AI)
 
-### [BookQWise AI](https://github.com/wiz-abhi/BookWise-AI) · Answers with citations
+[![BookQWise AI — retrieval with citations](assets/bookqwise.svg)](https://github.com/wiz-abhi/BookWise-AI)
 
-Upload a book and ask about a passage, character, or idea. Answers cite the book so you can check them against the original text.
+Ask questions across PDF, EPUB, or text books and follow the citations back to the source. Scanned pages go through OCR before indexing.
 
-**Under the hood:** PDF, EPUB, and text ingestion, OCR for scanned pages, pgvector search, and Gemini for answer generation.
+<sub>Gemini · pgvector · OCR</sub> · [View source →](https://github.com/wiz-abhi/BookWise-AI)
 
-### [AI Zipper](https://github.com/wiz-abhi/Zipper) · On-device classification
+[![AI Zipper — on-device classification](assets/zipper.svg)](https://github.com/wiz-abhi/Zipper)
 
-Drop in a pile of files, review the suggested folders, then download an organized ZIP. Classification uses filenames and runs entirely in the browser.
+Drop in a pile of files, review the proposed folders, and export a ZIP. The browser classifies filenames locally using rules, clustering, and optional MiniLM embeddings.
 
-**Under the hood:** Filename rules, TF-IDF and k-means clustering, and optional MiniLM embeddings via Transformers.js.
+<sub>TF-IDF · k-means · Transformers.js</sub> · [View source →](https://github.com/wiz-abhi/Zipper)
