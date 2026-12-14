@@ -1,22 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="224" viewBox="0 0 900 224">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="282" viewBox="0 0 900 282" role="img" aria-labelledby="title desc">
+  <title id="title">Abhishek Gupta | AI and full-stack development</title>
+  <desc id="desc">Lavender blueprint with a stylized animated request trace from you through an app to retrieval, voice, and on-device processing. This is a visual illustration, not service telemetry.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .intro { animation: enter .55s ease-out both; }
+      .node { animation: enter .5s ease-out .23s both; }
+      .wire { animation: flow 1.05s linear infinite; }
+      .packet { animation: travel 2.45s linear infinite; }
+      .packet.b { animation-delay: .85s; }
+      .packet.c { animation-delay: 1.55s; }
+      .led { animation: pulse 2.2s ease-in-out infinite; }
+    }
+    @keyframes enter { from { opacity: 0; transform: translateY(9px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes flow { to { stroke-dashoffset: -14; } }
+    @keyframes travel { 0% { opacity: 0; cx: 584px; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { opacity: 0; cx: 757px; } }
+    @keyframes pulse { 50% { opacity: .35; } }
+  </style>
   <defs>
     <linearGradient id="paper" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0" stop-color="#F7F2FF"/>
-      <stop offset="1" stop-color="#DDD1FF"/>
+      <stop stop-color="#faf6ff"/><stop offset="1" stop-color="#dfd1fa"/>
     </linearGradient>
-    <pattern id="graph" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M20 0H0v20" fill="none" stroke="#7656B8" opacity=".14"/>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M18 0H0V18" fill="none" stroke="#77569f" stroke-opacity=".14"/>
     </pattern>
+    <clipPath id="card"><rect x="1" y="1" width="898" height="280" rx="19"/></clipPath>
   </defs>
-  <rect x="1" y="1" width="898" height="222" rx="20" fill="url(#paper)" stroke="#B8A4DE"/>
-  <rect x="630" y="22" width="248" height="180" rx="13" fill="url(#graph)"/>
-  <g fill="none" stroke="#6A42AD" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M646 112h32l12-21 13 42 15-60 17 76 16-53 11 16h84"/>
-    <path d="M798 74v76m-16-38h32" opacity=".35"/>
-    <circle cx="798" cy="112" r="27" opacity=".4"/>
-    <circle cx="846" cy="112" r="5" fill="#6A42AD"/>
+  <rect x="1" y="1" width="898" height="280" rx="19" fill="url(#paper)" stroke="#ab94d1"/>
+  <rect width="900" height="282" fill="url(#grid)" clip-path="url(#card)"/>
+  <g class="intro">
+    <rect x="25" y="25" width="468" height="232" rx="18" fill="#fbf6ff" stroke="#896aba" stroke-width="2" stroke-dasharray="7 5"/>
+    <text x="48" y="68" fill="#62418c" font-family="Consolas,monospace" font-size="19" letter-spacing="2">@WIZ-ABHI</text>
+    <text x="45" y="134" fill="#29203d" font-family="Georgia,serif" font-size="54" font-weight="700" letter-spacing="-1">Abhishek Gupta</text>
+    <text x="48" y="178" fill="#51376e" font-family="Arial,sans-serif" font-size="26">AI &amp; full-stack developer</text>
+    <text x="48" y="222" fill="#62418c" font-family="Consolas,monospace" font-size="19">VOICE · RETRIEVAL · LOCAL-FIRST</text>
   </g>
-  <text x="45" y="62" fill="#593787" font-family="Consolas, monospace" font-size="20" letter-spacing="2">@WIZ-ABHI</text>
-  <text x="41" y="132" fill="#241B38" font-family="Georgia, serif" font-size="63" font-weight="700" letter-spacing="-2">Abhishek Gupta</text>
-  <text x="46" y="178" fill="#563C78" font-family="Arial, sans-serif" font-size="25">AI developer · Computer Science student</text>
+  <g class="node" font-family="Consolas,monospace">
+    <circle class="led" cx="532" cy="59" r="5" fill="#7946be"/>
+    <text x="546" y="65" fill="#573884" font-size="16" letter-spacing="1.1">REQUEST TRACE</text>
+    <path class="wire" d="M594 149H624M696 149H725V100H760M725 149H760M725 149V198H760" fill="none" stroke="#7f51c1" stroke-width="2" stroke-dasharray="6 8"/>
+    <g fill="#fbf8ff" stroke="#8765b9" stroke-width="1.5">
+      <rect x="522" y="133" width="72" height="32" rx="7"/>
+      <rect x="624" y="133" width="72" height="32" rx="7" fill="#d1bcf4"/>
+      <rect x="760" y="84" width="115" height="32" rx="7"/>
+      <rect x="760" y="133" width="115" height="32" rx="7"/>
+      <rect x="760" y="182" width="115" height="32" rx="7"/>
+    </g>
+    <g fill="#3b285a" text-anchor="middle" font-size="17">
+      <text x="558" y="155">You</text><text x="660" y="155">App</text>
+      <text x="817.5" y="106">Retrieval</text><text x="817.5" y="155">Voice</text><text x="817.5" y="204">On-device</text>
+    </g>
+    <defs><clipPath id="gap"><path d="M595 140h28v18h-28zM698 140h61v18h-61z"/></clipPath></defs>
+    <g fill="#6531af" clip-path="url(#gap)">
+      <circle class="packet" cx="608" cy="149" r="3.5"/>
+      <circle class="packet b" cx="710" cy="149" r="3.5"/>
+      <circle class="packet c" cx="743" cy="149" r="3.5"/>
+    </g>
+    <text x="874" y="250" fill="#5f4186" text-anchor="end" font-size="19">abhix.dev</text>
+  </g>
 </svg>
