@@ -1,39 +1,57 @@
-<a href="https://abhix.dev/"><img src="assets/abhix-banner.svg" width="900" alt="Abhishek Gupta, AI developer and Computer Science student" /></a>
+<div align="center">
+  <a href="https://abhix.dev/"><img src="assets/abhix-banner.svg" width="900" alt="Abhishek Gupta, AI developer and Computer Science student" /></a>
 
-<p align="center">
-  <a href="https://abhix.dev/"><img src="https://img.shields.io/badge/abhix.dev-E8E2FF?style=for-the-badge&amp;logo=vercel&amp;logoColor=241B38" alt="Portfolio at abhix.dev" /></a>
-  <a href="https://www.linkedin.com/in/abhishek-gupta-4b03b9276/"><img src="https://img.shields.io/badge/LinkedIn-E8E2FF?style=for-the-badge&amp;logoColor=241B38" alt="LinkedIn" /></a>
-  <a href="mailto:abhishekg8318@gmail.com"><img src="https://img.shields.io/badge/Email-E8E2FF?style=for-the-badge&amp;logo=gmail&amp;logoColor=241B38" alt="Email Abhishek" /></a>
-</p>
+  <p>
+    <a href="https://abhix.dev/"><img src="https://img.shields.io/badge/Portfolio-abhix.dev-5B3A92?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio at abhix.dev" /></a>
+    <a href="https://www.linkedin.com/in/abhishek-gupta-4b03b9276/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:abhishekg8318@gmail.com"><img src="https://img.shields.io/badge/Email-7B4AC4?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Abhishek" /></a>
+  </p>
 
-Hey, I’m **Abhishek**. I study Computer Science and build AI apps. I like working on the parts you notice when you use them: whether you can interrupt a voice interview, check an answer against the original book, or organize your files without uploading them.
+  <img src="assets/abhix-terminal.svg" width="900" alt="Terminal profile for wiz-abhi: B.Tech Computer Science (AI), class of 2027; builds voice, retrieval, and local-first apps." />
+</div>
 
-I mostly work with **TypeScript, React, Next.js, and Node.js**. Lately I’ve been working with streaming speech, retrieval with citations, and models that run in the browser.
+I’m Abhishek, a **B.Tech Computer Science (AI) student graduating in 2027**. I build apps where the details matter: interrupting a voice interview mid-sentence, checking an AI answer against the original book, or sorting files without uploading them.
 
-## Featured projects
+**Open to internships and graduate tech roles**, onsite, hybrid, or remote.
 
-🎙️ **[RealPrep AI](https://github.com/wiz-abhi/RealPrep-AI)** · [Try it](https://realprep.abhix.dev/)  
-Practice a technical, behavioral, or system design interview out loud. The interviewer adapts to your résumé, lets you interrupt mid-sentence, and uses actual execution results when reviewing code.
+---
 
-📚 **[BookQWise AI](https://github.com/wiz-abhi/BookWise-AI)** · [Try it](https://book-wise-ai.vercel.app/)  
-Ask questions about a PDF, EPUB, or text book. It indexes the text with pgvector, uses OCR for scanned pages, and cites the passages behind its answers.
+## `GET /projects` · Featured work
 
-⚡ **[AI Zipper](https://github.com/wiz-abhi/Zipper)** · [Try it](https://zipper-five.vercel.app/)  
-Turn a pile of files into an organized ZIP. It groups filenames using rules and clustering, with optional MiniLM embeddings that run in the browser.
+| Project | What I built | Links |
+|:--|:--|:--|
+| **RealPrep AI** | Voice-first mock interviews that use your résumé for context. You can interrupt the interviewer and run code mid-session. | [Code](https://github.com/wiz-abhi/RealPrep-AI) · [Try it](https://realprep.abhix.dev/) |
+| **BookWise AI** | A reading companion that answers questions about PDF, EPUB, and TXT books and links back to passages retrieved with pgvector. | [Code](https://github.com/wiz-abhi/BookWise-AI) · [Try it](https://book-wise-ai.vercel.app/) |
+| **Zipper** | A browser-only file organizer. It groups filenames with rules, clustering, or local embeddings and exports the folders as a ZIP. | [Code](https://github.com/wiz-abhi/Zipper) · [Try it](https://zipper-five.vercel.app/) |
 
-## Hackathon builds
+## `GET /open-source` · Contributions
 
-- **[SOBER](https://github.com/wiz-abhi/SOBER)** — A CI workflow for AI agent memory. It versions a Cognee knowledge graph, runs regression checks, and can roll back changes.
-- **[Kavach](https://github.com/wiz-abhi/Kavach)** — A Neo4j dashboard that detects coordinated fraud rings by connecting accounts, devices, and transactions. [Watch the demo](https://youtu.be/EZZLWpmqrS0)
-- **[Quiet Hours](https://github.com/wiz-abhi/Quiet-Hours)** — A Slack app that spots prolonged solo incident response, drafts a handoff, and asks before paging a backup.
-- **[Whodunit](https://github.com/wiz-abhi/WhodUnit)** — Compares healthy and failing traces, then turns the distinguishing pattern into a verified SigNoz query. [Try the replay](https://wiz-abhi-whodunit-replay.static.hf.space/)
+I’ve contributed [16 merged pull requests to Coral](https://github.com/withcoral/coral/pulls?q=is%3Apr+is%3Amerged+author%3Awiz-abhi), including integrations for [Google Gemini](https://github.com/withcoral/coral/pull/917), [Trello](https://github.com/withcoral/coral/pull/763), and [Wikipedia](https://github.com/withcoral/coral/pull/787).
+
+## `GET /hackathons` · Prototypes
+
+| Build | What I tried |
+|:--|:--|
+| **[SOBER](https://github.com/wiz-abhi/SOBER)** | Version, test, and roll back an AI agent’s memory the way you would application code. |
+| **[Kavach](https://github.com/wiz-abhi/Kavach)** | Link accounts, devices, and transactions in Neo4j to surface coordinated fraud patterns. [Demo](https://youtu.be/EZZLWpmqrS0) |
+| **[Quiet Hours](https://github.com/wiz-abhi/Quiet-Hours)** | A Slack app that notices when someone is handling an incident alone, drafts a handoff, and asks before paging a backup. |
+| **[Whodunit](https://github.com/wiz-abhi/WhodUnit)** | Compare healthy and failing traces, then turn the distinguishing pattern into a SigNoz query. [Replay](https://wiz-abhi-whodunit-replay.static.hf.space/) |
+
+## `GET /stack` · Tools I use
+
+| Area | Tools |
+|:--|:--|
+| **Web** | TypeScript, React, Next.js, Node.js, Express |
+| **AI and data** | Python, Gemini, PostgreSQL, pgvector, Neo4j |
+| **Shipping** | Git, Docker, Vercel |
 
 <details>
-<summary>Open source and coding practice</summary>
+<summary><code>GET /practice</code> · Coding practice</summary>
 
-- **[My Coral contribution write-up](https://github.com/wiz-abhi/coralpost)** — Notes on contributing pull requests to the Coral open-source project.
-- **[LeetSync](https://github.com/wiz-abhi/LeetSync)** — My LeetCode solutions, organized by problem.
+My [LeetSync repository](https://github.com/wiz-abhi/LeetSync) collects my LeetCode solutions by problem.
 
 </details>
 
-> More about me at [abhix.dev](https://abhix.dev/).
+---
+
+<p align="center"><a href="https://abhix.dev/">More about me at abhix.dev</a></p>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="234" viewBox="0 0 900 234" role="img" aria-labelledby="title desc">
+  <title id="title">wiz-abhi terminal profile</title>
+  <desc id="desc">whoami: Abhishek Gupta, B.Tech Computer Science (AI), class of 2027. Builds applications for voice, retrieval, and local-first workflows.</desc>
+  <rect x="1" y="1" width="898" height="232" rx="20" fill="#191326" stroke="#795EA6"/>
+  <path d="M2 47H898" stroke="#4C3B69"/>
+  <circle cx="27" cy="24" r="5" fill="#F1AAB7"/>
+  <circle cx="45" cy="24" r="5" fill="#F2D78D"/>
+  <circle cx="63" cy="24" r="5" fill="#C4AEFA"/>
+  <text x="82" y="30" fill="#E2D4FF" font-family="Consolas, Menlo, monospace" font-size="15">abhix.dev / terminal</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="21">
+    <text x="34" y="81" fill="#C4AEFA">$ whoami</text>
+    <text x="34" y="117" fill="#FFF9FF">name   : Abhishek Gupta</text>
+    <text x="34" y="154" fill="#E4D9F8">degree : Computer Science (AI), 2027</text>
+    <text x="34" y="191" fill="#E4D9F8">builds : voice, retrieval, local-first apps</text>
+  </g>
+  <path d="M778 126h22l9-17 11 33 12-48 15 31h17" fill="none" stroke="#C4AEFA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+</svg>
