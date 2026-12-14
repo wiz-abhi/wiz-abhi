@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I’m Abhishek Gupta. AI and full-stack developer.</title>
+  <desc id="desc">A hand-lettered note on lavender graph paper and an illustrated request trace from a laptop to an app, branching to voice, search and local AI. Portfolio: abhix.dev.</desc>
+  <style>
+    .pen {fill:none;stroke:#302349;stroke-linecap:round;stroke-linejoin:round;stroke-width:3.5}
+    .fine {stroke-width:2.1}
+    .purple {stroke:#6840a2}
+    .label {fill:#342450;font:700 24px Arial,Helvetica,sans-serif;text-anchor:middle}
+    .dash {stroke:#7140ad;stroke-width:3.6;stroke-dasharray:5 10}
+    .marker {fill:none;stroke:#67409e;stroke-width:4.8;stroke-linecap:round;stroke-linejoin:round}
+    @media (prefers-reduced-motion:no-preference) {
+      .note {animation:settle .76s cubic-bezier(.18,1.45,.48,1) both;transform-origin:351px 205px}
+      .greeting {animation:write 1.15s .18s ease-out both}
+      .underline {animation:write 1s .85s ease-out both}
+      .signature {animation:write 1.55s 1.42s ease-in-out both}
+      .dash {animation:flow .86s linear infinite}
+      .packet {animation:move 2.8s linear infinite}
+      .second {animation-delay:-1.4s}
+      .glow {animation:glow 2s ease-in-out infinite}
+      .spark {animation:twinkle 3s ease-in-out infinite;transform-origin:617px 104px}
+    }
+    @keyframes settle {from{transform:translate(-6px,-18px) rotate(-2.2deg)}to{transform:none}}
+    @keyframes flow {to{stroke-dashoffset:-15}}
+    @keyframes write {from{stroke-dasharray:0 101}to{stroke-dasharray:101 0}}
+    @keyframes glow {50%{opacity:.25}}
+    @keyframes twinkle {50%{transform:scale(.78) rotate(9deg)}}
+    @keyframes move {0%{stroke-dashoffset:9}100%{stroke-dashoffset:-102}}
+  </style>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" fill="none" stroke="#8e72ba" stroke-opacity=".26" stroke-width="1.2"/></pattern>
+    <pattern id="paper" width="109" height="77" patternUnits="userSpaceOnUse">
+      <path d="M6 20l5 1m81 30 3-1M53 15l2-2M26 55h4M69 67l8-1M84 5h2M46 38h2" stroke="#634497" stroke-opacity=".09" stroke-linecap="round"/>
+      <path d="M20 32h4M61 46l6-1M36 70l2-1M90 23l4 1M6 57l3-1" stroke="white" stroke-width="2" opacity=".55"/>
+    </pattern>
+    <pattern id="tape" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><rect width="12" height="12" fill="#c4a5fa"/><path d="M4 0V12" stroke="#e2caff" stroke-width="5"/></pattern>
+  </defs>
+  <rect width="1200" height="420" rx="16" fill="#f2ecfd"/>
+  <rect width="1200" height="420" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="420" rx="16" fill="url(#paper)"/>
+  <g class="note">
+    <g transform="rotate(-1.3 356 210)">
+      <path fill="#50278e" opacity=".14" d="M48 51L672 48 681 377 63 386 39 365Z"/>
+      <path fill="#fffdf4" stroke="#422958" stroke-width="3.2" stroke-linejoin="round" d="M39 43Q279 39 437 42L665 40Q669 181 667 366Q442 369 206 366L66 369 37 343Q42 175 39 43Z"/>
+      <path fill="url(#paper)" d="M43 44H662V365H68L43 342Z"/>
+      <path class="pen fine" opacity=".42" d="M45 46Q350 47 655 43M662 52Q665 199 663 358M660 363Q465 361 273 365M39 64L42 339"/>
+      <path fill="#e4d8f7" stroke="#35224d" stroke-width="2.4" d="M38 342L66 341 67 369Z"/>
+      <g fill="url(#tape)" opacity=".9">
+        <path transform="rotate(-19 90 48)" d="M10 30l6 3-6 5 6 4-4 7 4 4-5 6 6 3-4 5 158-1-4-6 4-5-6-4 5-5-4-4 4-6-6-2 5-5Z"/>
+        <path transform="rotate(11 570 42)" d="M500 25l6 4-4 7 3 4-5 7 4 4-3 6 138 3-3-5 4-5-5-6 4-4-4-7 5-6Z"/>
+      </g>
+      <!-- Pen lettering rather than a platform-dependent cursive font: Hi, I'm -->
+      <g transform="translate(87 82) skewX(-12)" class="marker">
+        <path class="greeting" pathLength="100" d="M2 0Q1 17 3 37M28 1L28 36M-1 21Q16 17 31 17M43 14Q40 34 46 36Q49 37 54 31M43 4l1-1M62 34q0 7-6 12M90 2Q102 0 113 1M101 3L100 36M88 36Q96 35 111 36M124 1Q125 6 120 11M134 15L134 36Q136 20 144 16Q153 11 151 34Q154 18 162 16Q169 14 169 27Q169 41 179 33"/>
+      </g>
+      <g class="spark pen purple" stroke-width="3.2"><path fill="#ffd383" d="M618 78Q620 98 638 102Q619 105 617 126Q615 106 596 104Q615 99 618 78Z"/><path d="M586 102l-13-3M598 83l-8-12M640 87l10-8"/></g>
+      <text x="81" y="205" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="77" letter-spacing="-3.4" fill="#302049" textLength="535" lengthAdjust="spacingAndGlyphs">Abhishek Gupta</text>
+      <path class="marker underline" pathLength="100" stroke-opacity=".96" d="M89 226Q258 211 435 226Q528 230 618 218Q552 227 475 229"/>
+      <text x="86" y="278" font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="34" fill="#643797">AI &amp; full-stack developer</text>
+      <text x="88" y="329" font-family="Consolas,Menlo,monospace" font-size="22" fill="#554667">TypeScript · Python · PostgreSQL</text>
+    </g>
+  </g>
+  <g>
+    <circle class="glow" cx="741" cy="65" r="11" fill="#ba90ec"/>
+    <circle cx="741" cy="65" r="5.5" fill="#542f8c"/>
+    <text x="762" y="72" font-family="Consolas,Menlo,monospace" font-weight="bold" font-size="20" letter-spacing="2" fill="#563785">REQUEST TRACE</text>
+    <g class="pen dash">
+      <path d="M802 196Q824 200 851 197M944 198Q970 202 1010 194M920 154C944 107 956 110 1015 113M919 243C938 289 969 281 1010 280"/>
+    </g>
+    <g class="pen purple" stroke-dasharray="1 109" style="stroke-width:8">
+      <path class="packet" pathLength="100" d="M801 196Q826 200 854 197"/>
+      <path class="packet" pathLength="100" d="M944 198Q971 202 1010 194"/>
+      <path class="packet second" pathLength="100" d="M920 154C944 107 956 110 1015 113"/>
+      <path class="packet" pathLength="100" d="M919 243C938 289 969 281 1010 280"/>
+    </g>
+    <g class="pen purple" style="stroke-width:3"><path d="M839 189l12 8-12 7M998 186l12 8-10 9M1001 104l14 9-14 7M999 271l11 9-10 8"/></g>
+    <!-- Tiny notebook computer, drawn twice in ink. -->
+    <g transform="rotate(-3 756 197)">
+      <path d="M713 225L714 169Q713 159 721 158L793 160Q799 160 798 169L797 225Z" fill="#fffdf6" stroke="#35264e" stroke-width="3.5"/>
+      <path d="M720 218L722 167 791 168 790 217Z" fill="#d1c0f7" stroke="#35264e" stroke-width="2"/>
+      <path d="M713 224L797 225 813 238Q773 241 698 238Z" fill="#ece0ff" stroke="#35264e" stroke-width="3.5" stroke-linejoin="round"/>
+      <path class="pen fine" d="M705 241Q738 245 807 242M747 231l18 1M702 174l-10-4M705 161l-7-9M714 151l-2-11"/>
+      <text class="label" x="756" y="201">You</text>
+    </g>
+    <path d="M872 160C911 139 947 165 946 199C948 237 901 260 871 234C847 216 848 175 872 160Z" fill="#ffdf91" stroke="#36244e" stroke-width="3.7"/>
+    <path class="pen fine" d="M858 177Q878 141 920 159M853 206Q855 242 902 247M938 220Q951 196 943 185"/>
+    <text class="label" x="900" y="207">App</text>
+    <g stroke="#3c2857" stroke-width="3.2" stroke-linejoin="round">
+      <path fill="#fffdf6" d="M1027 88Q1096 91 1152 87L1153 136Q1098 134 1025 138Z"/>
+      <path fill="#fffdf6" d="M1024 170Q1085 168 1156 171L1154 220Q1117 223 1026 219Z"/>
+      <path fill="#fffdf6" d="M1023 256Q1087 258 1157 254L1159 304Q1103 307 1025 304Z"/>
+    </g>
+    <path class="pen fine purple" opacity=".8" d="M1029 142l129-2-1-49M1030 225l129-1 1-47M1031 310l132-2-1-46"/>
+    <g class="label"><text x="1090" y="121">Voice</text><text x="1090" y="203">Search</text><text x="1091" y="289">Local AI</text></g>
+    <!-- A handwritten link and looping arrow, no embedded font required. -->
+    <path class="pen purple signature" pathLength="100" d="M838 358C790 377 722 347 750 319C768 301 789 333 761 333C733 333 722 306 748 270M731 278L749 268 748 289"/>
+    <g transform="translate(870 336) rotate(-3) skewX(-13)" class="marker">
+      <path class="signature" pathLength="100" d="M20 15C13 5 1 17 2 29C4 39 17 28 21 12Q18 39 29 30M34 1L32 33C39 12 54 4 52 22Q49 35 36 33M63 0L62 33Q79 1 81 18Q79 39 90 29M99 12Q95 37 105 32M99 1l1-1M115 13L134 32M133 11L113 34M147 32l1-1M179 15C172 4 159 21 161 30Q165 40 178 18L181 0Q175 40 187 31M193 26C213 22 213 6 202 12C187 18 192 45 214 28M220 13Q222 60 241 11"/>
+      <path class="signature" pathLength="100" d="M0 47Q110 39 241 46" style="stroke-width:2.8"/>
+    </g>
+  </g>
+</svg>
